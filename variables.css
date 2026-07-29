@@ -1,0 +1,38 @@
+/* Central CSS variables for the project */
+:root {
+  --main-color: #075ac1;
+  --color-dark: #1d2231;
+  --text-gray: #8390a2;
+  --body-bg: #f1f5f9;
+}
+
+/* Typography scale (rem-based) */
+:root {
+  --fs-xs: 0.75rem; /* 12px */
+  --fs-sm: 0.875rem; /* 14px */
+  --fs-md: 1rem; /* 16px */
+  --fs-lg: 1.125rem; /* 18px */
+  --fs-xl: 1.25rem; /* 20px */
+}
+
+/* Spacing scale */
+:root {
+  --space-xxs: 0.25rem; /*4px*/
+  --space-xs: 0.5rem; /*8px*/
+  --space-sm: 0.75rem; /*12px*/
+  --space-md: 1rem; /*16px*/
+  --space-lg: 1.5rem; /*24px*/
+  --space-xl: 2rem; /*32px*/
+}
+
+/* Layout helpers */
+:root {
+  --header-h: 3.75rem; /*60px*/
+  --sidebar-w: 15rem; /*240px*/
+  --sidebar-collapsed-w: 3.75rem; /*60px*/
+  --avatar-size: 2.375rem; /*38px*/
+  --bday-img-size: 3.75rem; /*60px*/
+  --input-h: 2.375rem; /*38px*/
+  --radius-sm: 4px;
+  --radius-md: 7px;
+}
